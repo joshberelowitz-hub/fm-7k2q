@@ -1,56 +1,56 @@
-  ok   yahoo_DXY (0.1s, 5266 rows)
-  ok   yahoo_EURUSD (0.1s, 5427 rows)
-  ok   oecd_rates (0.3s, 443 rows)
-  ok   yahoo_GBPUSD (0.1s, 5439 rows)
-  ok   yahoo_MOVE (0.1s, 5171 rows)
-  ok   yahoo_JPY (0.5s, 5427 rows)
-  ok   imf_GGXWDG_NGDP (0.3s, 272 rows)
-  ok   acm_tp (1.1s, 786 rows)
-  ok   boe_10y (1.1s, 5285 rows)
-  ok   cnbc_fr_it_10y (0.8s, 524 rows)
-  ok   imf_GGXCNL_NGDP (0.3s, 272 rows)
-  ok   bbk_10y (1.3s, 5313 rows)
-  ok   imf_NGDP_RPCH (0.2s, 312 rows)
-  ok   imf_GGXONLB_NGDP (0.3s, 272 rows)
-  ok   imf_PCPIPCH (0.2s, 312 rows)
-  ok   imf_GGR_NGDP (0.5s, 272 rows)
-  ok   imf_GGSB_NPGDP (0.5s, 257 rows)
-  ok   mof_jgb (2.6s, 5118 rows)
-  ok   ust_real_curve (256.1s, 5230 rows)
-  ok   ust_curve (256.6s, 5231 rows)
-  ok   curve_us_gsw (0.3s, 16328 rows)
-  ok   curve_uk_daily (0.7s, 1 rows)
-  ok   curve_de_monthly (1.0s, 359 rows)
+  ok   yahoo_JPY (0.1s, 5428 rows)
+  ok   yahoo_DXY (0.2s, 5267 rows)
+  ok   yahoo_EURUSD (0.2s, 5428 rows)
+  ok   yahoo_GBPUSD (0.2s, 5440 rows)
+  ok   yahoo_MOVE (0.1s, 5173 rows)
+  ok   acm_tp (1.5s, 786 rows)
+  ok   oecd_rates (1.5s, 443 rows)
+  ok   boe_10y (1.6s, 5287 rows)
+  ok   bbk_10y (1.7s, 5315 rows)
+  ok   imf_GGXWDG_NGDP (0.5s, 272 rows)
+  ok   imf_GGXCNL_NGDP (0.5s, 272 rows)
+  ok   cnbc_fr_it_10y (1.7s, 524 rows)
+  ok   imf_NGDP_RPCH (0.5s, 312 rows)
+  ok   imf_GGXONLB_NGDP (0.6s, 272 rows)
+  ok   mof_jgb (2.5s, 5119 rows)
+  ok   imf_PCPIPCH (0.6s, 312 rows)
+  ok   imf_GGR_NGDP (0.6s, 272 rows)
+  ok   imf_GGSB_NPGDP (0.6s, 257 rows)
+  ok   ust_curve (6.2s, 5235 rows)
+  ok   ust_real_curve (6.7s, 5234 rows)
+  ok   curve_us_gsw (0.5s, 16328 rows)
+  ok   curve_uk_daily (0.7s, 3 rows)
+  ok   curve_de_monthly (1.5s, 359 rows)
+  ok   curve_jp_mof (2.1s, 10135 rows)
   ok   curve_uk_monthly (2.4s, 683 rows)
-  ok   curve_jp_mof (2.9s, 10134 rows)
-  ok   curve_de_daily (4.1s, 45 rows)
-  ok   euribor1m (8.8s, 395 rows)
+  ok   euribor1m (2.6s, 395 rows)
+  ok   curve_de_daily (5.1s, 46 rows)
 Wrote site/index.html — 7 sections, 0 warnings
 DATA HEALTH:
-  yahoo_DXY                                fresh                                                        2026-12-03
-  yahoo_EURUSD                             fresh                                                        2026-12-03
-  oecd_rates                               fresh                                                        2026-11-01
-  yahoo_GBPUSD                             fresh                                                        2026-12-03
-  yahoo_MOVE                               fresh                                                        2026-12-02
-  yahoo_JPY                                fresh                                                        2026-12-03
-  imf_GGXWDG_NGDP                          fresh                                                        
+  yahoo_JPY                                fresh                                                        2026-12-04
+  yahoo_DXY                                fresh                                                        2026-12-04
+  yahoo_EURUSD                             fresh                                                        2026-12-04
+  yahoo_GBPUSD                             fresh                                                        2026-12-04
+  yahoo_MOVE                               fresh                                                        2026-12-04
   acm_tp                                   fresh                                                        2026-11-30
-  boe_10y                                  fresh                                                        2026-11-30
-  cnbc_fr_it_10y                           fresh                                                        2026-12-03
+  oecd_rates                               fresh                                                        2026-11-01
+  boe_10y                                  fresh                                                        2026-12-02
+  bbk_10y                                  fresh                                                        2026-12-04
+  imf_GGXWDG_NGDP                          fresh                                                        
   imf_GGXCNL_NGDP                          fresh                                                        
-  bbk_10y                                  fresh                                                        2026-12-02
+  cnbc_fr_it_10y                           fresh                                                        2026-12-04
   imf_NGDP_RPCH                            fresh                                                        
   imf_GGXONLB_NGDP                         fresh                                                        
+  mof_jgb                                  fresh                                                        2026-12-03
   imf_PCPIPCH                              fresh                                                        
   imf_GGR_NGDP                             fresh                                                        
   imf_GGSB_NPGDP                           fresh                                                        
-  mof_jgb                                  fresh                                                        2026-12-02
-  ust_real_curve                           fresh                                                        2026-11-27
-  ust_curve                                fresh                                                        2026-11-27
+  ust_curve                                fresh                                                        2026-12-03
+  ust_real_curve                           fresh                                                        2026-12-03
+  curve_uk_daily                           fresh                                                        2026-12-03
   curve_us_gsw                             fresh                                                        2026-11-27
-  curve_uk_daily                           fresh                                                        2026-12-01
   curve_de_monthly                         fresh                                                        2026-11-01
+  curve_jp_mof                             fresh                                                        2026-12-03
   curve_uk_monthly                         fresh                                                        2026-11-30
-  curve_jp_mof                             fresh                                                        2026-12-02
-  curve_de_daily                           fresh                                                        2026-12-02
   euribor1m                                fresh                                                        2026-11-01
+  curve_de_daily                           fresh                                                        2026-12-04

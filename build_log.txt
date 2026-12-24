@@ -1,56 +1,56 @@
-  ok   yahoo_DXY (0.3s, 5279 rows)
-  ok   yahoo_JPY (0.3s, 5441 rows)
-  ok   oecd_rates (0.3s, 443 rows)
-  ok   yahoo_EURUSD (0.2s, 5441 rows)
-  ok   yahoo_MOVE (0.2s, 5184 rows)
-  ok   yahoo_GBPUSD (0.3s, 5453 rows)
-  ok   imf_GGXWDG_NGDP (0.4s, 272 rows)
-  ok   boe_10y (1.3s, 5298 rows)
-  ok   acm_tp (1.3s, 786 rows)
-  ok   imf_GGXCNL_NGDP (0.5s, 272 rows)
-  ok   bbk_10y (1.7s, 5328 rows)
-  ok   imf_NGDP_RPCH (0.4s, 312 rows)
-  ok   imf_GGXONLB_NGDP (0.4s, 272 rows)
-  ok   imf_PCPIPCH (0.4s, 312 rows)
-  ok   cnbc_fr_it_10y (1.3s, 523 rows)
-  ok   imf_GGSB_NPGDP (0.3s, 257 rows)
-  ok   imf_GGR_NGDP (0.4s, 272 rows)
-  ok   mof_jgb (2.8s, 5132 rows)
-  ok   ust_curve (2.9s, 5248 rows)
-  ok   ust_real_curve (3.2s, 5247 rows)
-  ok   curve_us_gsw (0.3s, 16343 rows)
-  FAIL curve_uk_monthly (0.4s): AttributeError: partially initialized module 'openpyxl' has no attribute 'Workbook' (most likely due to a circular import)
-  ok   curve_uk_daily (0.7s, 13 rows)
+  ok   yahoo_JPY (0.4s, 5442 rows)
+  ok   yahoo_DXY (0.5s, 5281 rows)
+  ok   acm_tp (1.2s, 786 rows)
+  ok   yahoo_GBPUSD (0.8s, 5454 rows)
+  ok   yahoo_EURUSD (0.8s, 5442 rows)
+  ok   oecd_rates (1.4s, 443 rows)
+  ok   yahoo_MOVE (0.3s, 5187 rows)
+  ok   bbk_10y (1.8s, 5328 rows)
+  ok   boe_10y (2.2s, 5298 rows)
+  ok   imf_GGXWDG_NGDP (1.7s, 272 rows)
+  ok   cnbc_fr_it_10y (2.0s, 524 rows)
+  ok   imf_GGXONLB_NGDP (1.5s, 272 rows)
+  ok   mof_jgb (3.4s, 5133 rows)
+  ok   imf_GGXCNL_NGDP (1.9s, 272 rows)
+  ok   ust_curve (3.8s, 5249 rows)
+  ok   imf_GGR_NGDP (0.7s, 272 rows)
+  ok   imf_GGSB_NPGDP (0.8s, 257 rows)
+  ok   imf_NGDP_RPCH (2.0s, 312 rows)
+  ok   ust_real_curve (2.9s, 5248 rows)
+  ok   imf_PCPIPCH (1.3s, 312 rows)
+  ok   curve_us_gsw (0.5s, 16343 rows)
+  ok   curve_uk_daily (0.9s, 13 rows)
   ok   curve_de_monthly (1.3s, 359 rows)
-  ok   curve_jp_mof (2.1s, 10148 rows)
-  ok   curve_de_daily (4.0s, 46 rows)
-  ok   euribor1m (21.2s, 395 rows)
+  ok   curve_jp_mof (2.4s, 10149 rows)
+  ok   curve_uk_monthly (2.9s, 683 rows)
+  ok   curve_de_daily (4.2s, 45 rows)
+  ok   euribor1m (17.8s, 395 rows)
 Wrote site/index.html — 7 sections, 0 warnings
 DATA HEALTH:
-  yahoo_DXY                                fresh                                                        2026-12-23
-  yahoo_JPY                                fresh                                                        2026-12-23
-  oecd_rates                               fresh                                                        2026-11-01
-  yahoo_EURUSD                             fresh                                                        2026-12-23
-  yahoo_MOVE                               fresh                                                        2026-12-21
-  yahoo_GBPUSD                             fresh                                                        2026-12-23
-  imf_GGXWDG_NGDP                          fresh                                                        
+  yahoo_JPY                                fresh                                                        2026-12-24
+  yahoo_DXY                                fresh                                                        2026-12-24
   acm_tp                                   fresh                                                        2026-11-30
-  boe_10y                                  fresh                                                        2026-12-17
-  imf_GGXCNL_NGDP                          fresh                                                        
+  yahoo_GBPUSD                             fresh                                                        2026-12-24
+  yahoo_EURUSD                             fresh                                                        2026-12-24
+  oecd_rates                               fresh                                                        2026-11-01
+  yahoo_MOVE                               fresh                                                        2026-12-24
   bbk_10y                                  fresh                                                        2026-12-23
-  imf_NGDP_RPCH                            fresh                                                        
+  boe_10y                                  fresh                                                        2026-12-17
+  imf_GGXWDG_NGDP                          fresh                                                        
+  cnbc_fr_it_10y                           fresh                                                        2026-12-24
   imf_GGXONLB_NGDP                         fresh                                                        
-  imf_PCPIPCH                              fresh                                                        
-  cnbc_fr_it_10y                           fresh                                                        2026-12-23
-  imf_GGSB_NPGDP                           fresh                                                        
+  mof_jgb                                  fresh                                                        2026-12-23
+  imf_GGXCNL_NGDP                          fresh                                                        
+  ust_curve                                fresh                                                        2026-12-23
   imf_GGR_NGDP                             fresh                                                        
-  mof_jgb                                  fresh                                                        2026-12-22
-  ust_curve                                fresh                                                        2026-12-22
-  ust_real_curve                           fresh                                                        2026-12-22
+  imf_GGSB_NPGDP                           fresh                                                        
+  imf_NGDP_RPCH                            fresh                                                        
+  ust_real_curve                           fresh                                                        2026-12-23
+  imf_PCPIPCH                              fresh                                                        
   curve_us_gsw                             fresh                                                        2026-12-18
-  curve_uk_monthly                         cached copy (download failed: AttributeError)                2026-11-30
   curve_uk_daily                           fresh                                                        2026-12-17
   curve_de_monthly                         fresh                                                        2026-11-01
-  curve_jp_mof                             fresh                                                        2026-12-22
+  curve_jp_mof                             fresh                                                        2026-12-23
+  curve_uk_monthly                         fresh                                                        2026-11-30
   curve_de_daily                           fresh                                                        2026-12-23
   euribor1m                                fresh                                                        2026-11-01
